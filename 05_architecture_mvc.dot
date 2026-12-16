@@ -1,0 +1,20 @@
+
+digraph MVC {
+  rankdir=TB; graph [fontname="DejaVu Sans", fontsize=13, pad=0.3, nodesep=0.8, ranksep=0.55, label="Architecture MVC de l'application", labelloc=t, fontcolor="#1f3a5f"];
+  node [fontname="DejaVu Sans", fontsize=10, shape=record, style="filled", color="#1f3a5f"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#444444"];
+  user [shape=box, style="rounded,filled", fillcolor="#ffffff", label="Utilisateur"];
+  V [fillcolor="#e3ecf7", label="{VUE — view.py\nclasse ParcView (tk.Tk)|widgets Tkinter : Combobox, Entry,\nboutons, Treeview + Scrollbar\l|get_inputs()\lset_inputs(equipement)\lafficher_liste(liste)\lmessage_info(msg)\lmessage_erreur(msg)\ldemander_confirmation(msg)\l}"];
+  C [fillcolor="#fff8e1", label="{CONTRÔLEUR — controller.py\nclasse ParcController|validation : champs obligatoires,\ltype/état autorisés, série unique\l|ajouter()  rechercher()\lmodifier()  supprimer()\lafficher_tous()  selectionner()\lquitter()\l}"];
+  M [fillcolor="#e8f5e9", label="{MODÈLE — model.py\nclasse ParcModel (aucun Tkinter)|ajouter_equipement()\lrechercher_equipement()\lmodifier_equipement()\lsupprimer_equipement()\lafficher_tous()\lserie_existe()\l}"];
+  DB [shape=cylinder, style=filled, fillcolor="#eeeeee", label="parc_informatique.db\n(SQLite)\ntable equipements"];
+  main [shape=note, style=filled, fillcolor="#ffffff", label="main.py\n1. instancie le modèle\n2. instancie la vue\n3. instancie le contrôleur\n4. vue.mainloop()"];
+  user -> V [label="clics, saisies"];
+  V -> C [label="① événement\n(command / bind)"];
+  C -> M [label="② appel\nméthode CRUD"];
+  M -> DB [label="③ requête SQL\n(paramétrée)"];
+  DB -> M [label="④ lignes", style=dashed];
+  M -> C [label="⑤ dict / liste\nou exception", style=dashed];
+  C -> V [label="⑥ mise à jour\naffichage + messages", style=dashed];
+  main -> {V C M} [style=dotted, arrowhead=open, color="#888888"];
+}

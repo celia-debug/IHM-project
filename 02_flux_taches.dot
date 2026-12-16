@@ -1,0 +1,48 @@
+
+digraph Flux {
+  rankdir=TB; graph [fontname="DejaVu Sans", fontsize=13, pad=0.3, nodesep=0.3, ranksep=0.35, label="Modélisation du flux des tâches", labelloc=t, fontcolor="#1f3a5f"];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", fillcolor="#e3ecf7", color="#1f3a5f"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#444444"];
+  debut [shape=circle, label="", width=0.25, style=filled, fillcolor=black];
+  lancer [label="Lancement : main.py\ncréation/ouverture de la base SQLite"];
+  aff0 [label="Affichage de tout le parc\n(tableau Treeview)"];
+  choix [shape=diamond, label="Action de\nl'utilisateur ?", fillcolor="#ffffff", style=filled];
+
+  subgraph cluster_aj { label="T1 Ajouter"; color="#9bb3d1"; fontcolor="#1f3a5f"; style=rounded;
+    a1 [label="Saisir type, marque,\nmodèle, série,\nlocalisation, état"];
+    a2 [shape=diamond, label="Champs\ncomplets ?", fillcolor="#ffffff"];
+    a3 [shape=diamond, label="Série\nunique ?", fillcolor="#ffffff"];
+    a4 [label="INSERT en base\n« Équipement ajouté. »", fillcolor="#e8f5e9"];
+  }
+  subgraph cluster_rech { label="T2 Rechercher"; color="#9bb3d1"; fontcolor="#1f3a5f"; style=rounded;
+    r1 [label="Saisir critère(s) :\ntype / localisation /\nétat / n° série / texte libre"];
+    r2 [label="SELECT … WHERE …\nfiltrage du tableau", fillcolor="#e8f5e9"];
+  }
+  subgraph cluster_mod { label="T3 Modifier"; color="#9bb3d1"; fontcolor="#1f3a5f"; style=rounded;
+    m1 [label="Sélection dans la liste\n→ formulaire pré-rempli"];
+    m2 [label="Modifier les champs"];
+    m3 [shape=diamond, label="Champs valides\net série unique ?", fillcolor="#ffffff"];
+    m4 [label="UPDATE en base\n« Équipement modifié. »", fillcolor="#e8f5e9"];
+  }
+  subgraph cluster_sup { label="T4 Supprimer"; color="#9bb3d1"; fontcolor="#1f3a5f"; style=rounded;
+    s1 [label="Sélection dans la liste"];
+    s2 [shape=diamond, label="« Confirmer la\nsuppression ? »", fillcolor="#ffffff"];
+    s3 [label="DELETE en base", fillcolor="#e8f5e9"];
+  }
+  t5 [label="T5 Afficher tout\n(tri par type ou localisation)"];
+  t6 [shape=diamond, label="T6 Quitter :\nconfirmer ?", fillcolor="#ffffff"];
+  fin [shape=doublecircle, label="", width=0.2, style=filled, fillcolor=black];
+  err [label="Message d'erreur\n(champ manquant /\nsérie déjà existante)", fillcolor="#ffebee"];
+
+  debut -> lancer -> aff0 -> choix;
+  choix -> a1 [label="Ajouter"]; a1 -> a2; a2 -> a3 [label="oui"]; a2 -> err [label="non"]; a3 -> a4 [label="oui"]; a3 -> err [label="non"];
+  choix -> r1 [label="Rechercher"]; r1 -> r2;
+  choix -> m1 [label="Modifier"]; m1 -> m2 -> m3; m3 -> m4 [label="oui"]; m3 -> err [label="non"];
+  choix -> s1 [label="Supprimer"]; s1 -> s2; s2 -> s3 [label="oui"];
+  choix -> t5 [label="Afficher tout"];
+  choix -> t6 [label="Quitter"]; t6 -> fin [label="oui"];
+  retour [label="Retour à l'écran principal\n(attente d'une nouvelle action → « Action de l'utilisateur ? »)", shape=box, style="rounded,dashed", fillcolor="#ffffff"];
+  {a4 r2 m4 s3 t5 err} -> retour [color="#888888"];
+  s2 -> retour [label="non", color="#888888"];
+  t6 -> retour [label="non", color="#888888"];
+}

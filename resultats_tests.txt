@@ -1,0 +1,24 @@
+test_12_affichage_initial (tests.test_parc.TestControleur.test_12_affichage_initial) ... ok
+test_13_ajout_ok_et_normalisation (tests.test_parc.TestControleur.test_13_ajout_ok_et_normalisation) ... ok
+test_14_ajout_champ_manquant (tests.test_parc.TestControleur.test_14_ajout_champ_manquant) ... ok
+test_15_ajout_serie_existante (tests.test_parc.TestControleur.test_15_ajout_serie_existante) ... ok
+test_16_selection_remplit_formulaire (tests.test_parc.TestControleur.test_16_selection_remplit_formulaire) ... ok
+test_17_modification_sans_selection (tests.test_parc.TestControleur.test_17_modification_sans_selection) ... ok
+test_18_suppression_annulee_puis_confirmee (tests.test_parc.TestControleur.test_18_suppression_annulee_puis_confirmee) ... ok
+test_19_recherche_depuis_formulaire (tests.test_parc.TestControleur.test_19_recherche_depuis_formulaire) ... ok
+test_01_au_moins_10_equipements (tests.test_parc.TestModele.test_01_au_moins_10_equipements) ... ok
+test_02_filtre_par_type (tests.test_parc.TestModele.test_02_filtre_par_type) ... ok
+test_03_filtre_par_localisation (tests.test_parc.TestModele.test_03_filtre_par_localisation) ... ok
+test_04_filtre_par_etat (tests.test_parc.TestModele.test_04_filtre_par_etat) ... ok
+test_05_filtre_par_numero_serie (tests.test_parc.TestModele.test_05_filtre_par_numero_serie) ... ok
+test_06_filtres_combines (tests.test_parc.TestModele.test_06_filtres_combines) ... ok
+test_07_recherche_generique (tests.test_parc.TestModele.test_07_recherche_generique) ... ok
+test_08_tri_par_type_et_localisation (tests.test_parc.TestModele.test_08_tri_par_type_et_localisation) ... ok
+test_09_conflit_serie_a_l_ajout (tests.test_parc.TestModele.test_09_conflit_serie_a_l_ajout) ... ok
+test_10_conflit_serie_a_la_modification (tests.test_parc.TestModele.test_10_conflit_serie_a_la_modification) ... ok
+test_11_modifier_et_supprimer (tests.test_parc.TestModele.test_11_modifier_et_supprimer) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.010s
+
+OK

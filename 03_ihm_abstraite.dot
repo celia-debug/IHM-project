@@ -1,0 +1,38 @@
+
+digraph IHMA {
+  rankdir=LR; graph [fontname="DejaVu Sans", fontsize=13, pad=0.3, nodesep=0.4, ranksep=0.9, label="IHM abstraite — objets d'interaction et enchaînements (sans design)", labelloc=t, fontcolor="#1f3a5f", compound=true];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", fillcolor="#e3ecf7", color="#1f3a5f"];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#444444"];
+
+  subgraph cluster_saisie { label="Espace de saisie (formulaire)"; style="rounded"; color="#1f3a5f"; fontcolor="#1f3a5f";
+    zt [label="zone_type\n[choix dans liste fermée]"];
+    zm [label="zone_marque\n[texte]"];
+    zmo [label="zone_modele\n[texte]"];
+    zs [label="zone_numero_serie\n[texte, obligatoire, unique]"];
+    zl [label="zone_localisation\n[texte]"];
+    ze [label="zone_etat\n[choix dans liste fermée]"];
+  }
+  subgraph cluster_actions { label="Espace des commandes"; style="rounded"; color="#1f3a5f"; fontcolor="#1f3a5f";
+    node [fillcolor="#fff8e1"];
+    ba [label="bouton_ajouter"]; br [label="bouton_rechercher"]; bm [label="bouton_modifier"];
+    bs [label="bouton_supprimer"]; bt [label="bouton_afficher_tous"]; bq [label="bouton_quitter"];
+  }
+  subgraph cluster_aff { label="Espace d'affichage"; style="rounded"; color="#1f3a5f"; fontcolor="#1f3a5f";
+    node [fillcolor="#e8f5e9"];
+    tab [label="table_equipements\ncolonnes : Type | Marque | Modèle |\nSérie | Localisation | État\n(sélection d'une ligne)"];
+  }
+  subgraph cluster_dlg { label="Boîtes de dialogue abstraites"; style="rounded"; color="#1f3a5f"; fontcolor="#1f3a5f";
+    node [fillcolor="#ffebee"];
+    d1 [label="confirmation_suppression\n(Oui / Non)", fillcolor="#fff3e0"];
+    d2 [label="erreur_numero_serie_existant"];
+    d3 [label="erreur_champ_manquant"];
+    d4 [label="message_succes", fillcolor="#e8f5e9"];
+  }
+  zs -> ba [ltail=cluster_saisie, lhead=cluster_actions, label="les valeurs saisies\nalimentent les commandes"];
+  tab -> zs [ltail=cluster_aff, lhead=cluster_saisie, label="sélection d'une ligne\n→ charge le formulaire", style=dashed, constraint=false];
+  br -> tab [lhead=cluster_aff, label="résultats filtrés"];
+  bt -> tab [lhead=cluster_aff, label="tout le parc trié"];
+  ba -> d2 [label="série en double"]; ba -> d3 [label="champ vide"]; ba -> d4 [label="succès"];
+  bm -> d2; bm -> d4;
+  bs -> d1 [label="avant suppression"];
+}

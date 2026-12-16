@@ -1,0 +1,28 @@
+
+digraph CU {
+  rankdir=LR; graph [fontname="DejaVu Sans", fontsize=13, pad=0.3, nodesep=0.35, ranksep=1.1, label="Diagramme des cas d'utilisation — Gestion du parc informatique", labelloc=t, fontcolor="#1f3a5f"];
+  node [fontname="DejaVu Sans", fontsize=11]; edge [fontname="DejaVu Sans", fontsize=9, color="#555555"];
+  gest [label="«acteur»\nGestionnaire du parc\n(technicien / administrateur)", shape=box, style="rounded,filled", fillcolor="#ffffff", color="#1f3a5f", fontcolor="#1f3a5f"];
+  
+  subgraph cluster_sys {
+    label="Système : application de gestion du parc"; style="rounded,filled"; fillcolor="#fafcff"; color="#1f3a5f"; fontcolor="#1f3a5f"; fontsize=11;
+    node [shape=ellipse, style=filled, fillcolor="#e3ecf7", color="#1f3a5f"];
+    uc1 [label="UC1 Ajouter\nun équipement"];
+    uc2 [label="UC2 Rechercher\nun équipement"];
+    uc3 [label="UC3 Modifier\nun équipement"];
+    uc4 [label="UC4 Supprimer\nun équipement"];
+    uc5 [label="UC5 Afficher tout\nle parc (trié)"];
+    uc6 [label="UC6 Quitter\nl'application"];
+    node [fillcolor="#f4f4f4", style="filled,dashed"];
+    ucS [label="Sélectionner un\néquipement dans la liste"];
+    ucV [label="Vérifier l'unicité\ndu n° de série"];
+    ucC [label="Confirmer\nla suppression"];
+  }
+  gest -> {uc1 uc2 uc3 uc4 uc5 uc6} [arrowhead=none];
+  uc1 -> ucV [style=dashed, label="«include»"];
+  uc3 -> ucV [style=dashed, label="«include»"];
+  uc3 -> ucS [style=dashed, label="«include»"];
+  uc4 -> ucS [style=dashed, label="«include»"];
+  uc4 -> ucC [style=dashed, label="«include»"];
+  
+}

@@ -1,0 +1,18 @@
+
+digraph BDD {
+  graph [fontname="DejaVu Sans", pad=0.3, label="Schéma de la base SQLite", labelloc=t, fontcolor="#1f3a5f", fontsize=13];
+  node [fontname="DejaVu Sans", shape=plaintext];
+  t [label=<
+  <table border="1" cellborder="1" cellspacing="0" cellpadding="6" color="#1f3a5f">
+    <tr><td colspan="3" bgcolor="#1f3a5f"><font color="white"><b>equipements</b></font></td></tr>
+    <tr><td bgcolor="#e3ecf7"><b>Colonne</b></td><td bgcolor="#e3ecf7"><b>Type SQL</b></td><td bgcolor="#e3ecf7"><b>Contraintes</b></td></tr>
+    <tr><td align="left">id</td><td>INTEGER</td><td align="left">PRIMARY KEY AUTOINCREMENT</td></tr>
+    <tr><td align="left">type</td><td>TEXT</td><td align="left">NOT NULL (liste fermée)</td></tr>
+    <tr><td align="left">marque</td><td>TEXT</td><td align="left">NOT NULL</td></tr>
+    <tr><td align="left">modele</td><td>TEXT</td><td align="left">NOT NULL</td></tr>
+    <tr><td align="left">numero_serie</td><td>TEXT</td><td align="left"><b>NOT NULL UNIQUE</b></td></tr>
+    <tr><td align="left">localisation</td><td>TEXT</td><td align="left">NOT NULL</td></tr>
+    <tr><td align="left">etat</td><td>TEXT</td><td align="left">NOT NULL (liste fermée)</td></tr>
+    <tr><td align="left">date_ajout</td><td>TEXT</td><td align="left">NOT NULL (horodatage)</td></tr>
+  </table>>];
+}

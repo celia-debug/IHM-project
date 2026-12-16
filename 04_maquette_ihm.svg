@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1390" height="720" viewBox="0 0 1390 720" font-family="DejaVu Sans">
+<rect width="1390" height="720" fill="#ffffff"/>
+<text x="20" y="30.6" font-size="16" text-anchor="start" fill="#1f3a5f" font-weight="bold">Maquette fil de fer — Fenêtre principale « Gestion du parc informatique » (basse fidélité)</text>
+<rect x="20" y="50" width="960" height="640" rx="0" fill="#fafafa" stroke="#333333"/>
+<rect x="20" y="50" width="960" height="30" rx="0" fill="#d9d9d9" stroke="#333333"/>
+<text x="28" y="69.2" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">  Gestion du parc informatique</text>
+<text x="970" y="69.2" font-size="12" text-anchor="end" fill="#222222" font-weight="normal">—  ▢  ✕</text>
+<rect x="35" y="95" width="930" height="140" rx="0" fill="#ffffff" stroke="#777777" stroke-dasharray="6,4"/>
+<text x="45" y="114.2" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">Fiche équipement</text>
+<text x="50" y="147.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Type :</text>
+<rect x="170" y="130" width="290" height="26" rx="0" fill="#eeeeee" stroke="#777777"/>
+<text x="178" y="146.85" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">PC  ▼</text>
+<text x="50" y="181.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Marque :</text>
+<rect x="170" y="164" width="290" height="26" rx="0" fill="#ffffff" stroke="#777777"/>
+<text x="50" y="215.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Modèle :</text>
+<rect x="170" y="198" width="290" height="26" rx="0" fill="#ffffff" stroke="#777777"/>
+<text x="500" y="147.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Numéro de série :</text>
+<rect x="645" y="130" width="300" height="26" rx="0" fill="#ffffff" stroke="#777777"/>
+<text x="500" y="181.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Localisation :</text>
+<rect x="645" y="164" width="300" height="26" rx="0" fill="#ffffff" stroke="#777777"/>
+<text x="500" y="215.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">État :</text>
+<rect x="645" y="198" width="300" height="26" rx="0" fill="#eeeeee" stroke="#777777"/>
+<text x="653" y="214.85" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">Opérationnel  ▼</text>
+<rect x="35" y="250" width="120" height="32" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="95.0" y="270.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Ajouter</text>
+<rect x="165" y="250" width="120" height="32" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="225.0" y="270.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Rechercher</text>
+<rect x="295" y="250" width="120" height="32" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="355.0" y="270.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Modifier</text>
+<rect x="425" y="250" width="120" height="32" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="485.0" y="270.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Supprimer</text>
+<rect x="555" y="250" width="120" height="32" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="615.0" y="270.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Afficher tout</text>
+<rect x="845" y="250" width="120" height="32" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="905.0" y="270.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Quitter</text>
+<text x="35" y="315.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Recherche rapide :</text>
+<rect x="170" y="298" width="300" height="26" rx="0" fill="#ffffff" stroke="#777777"/>
+<text x="178" y="314.85" font-size="11" text-anchor="start" fill="#888888" font-weight="normal">texte libre…</text>
+<text x="710" y="315.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">Trier par :</text>
+<rect x="795" y="298" width="170" height="26" rx="0" fill="#eeeeee" stroke="#777777"/>
+<text x="803" y="314.85" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">Type  ▼</text>
+<rect x="35" y="340" width="130" height="28" rx="0" fill="#cfd8e3" stroke="#555555"/>
+<text x="100.0" y="358.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">Type</text>
+<rect x="165" y="340" width="130" height="28" rx="0" fill="#cfd8e3" stroke="#555555"/>
+<text x="230.0" y="358.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">Marque</text>
+<rect x="295" y="340" width="180" height="28" rx="0" fill="#cfd8e3" stroke="#555555"/>
+<text x="385.0" y="358.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">Modèle</text>
+<rect x="475" y="340" width="150" height="28" rx="0" fill="#cfd8e3" stroke="#555555"/>
+<text x="550.0" y="358.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">Série</text>
+<rect x="625" y="340" width="190" height="28" rx="0" fill="#cfd8e3" stroke="#555555"/>
+<text x="720.0" y="358.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">Localisation</text>
+<rect x="815" y="340" width="125" height="28" rx="0" fill="#cfd8e3" stroke="#555555"/>
+<text x="877.5" y="358.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">État</text>
+<rect x="35" y="368" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="43" y="379" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="368" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="173" y="379" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="368" width="180" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="303" y="379" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="368" width="150" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="483" y="379" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="368" width="190" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="633" y="379" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="368" width="125" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="823" y="379" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="398" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="43" y="409" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="398" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="173" y="409" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="398" width="180" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="303" y="409" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="398" width="150" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="483" y="409" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="398" width="190" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="633" y="409" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="398" width="125" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="823" y="409" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="428" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="43" y="439" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="428" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="173" y="439" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="428" width="180" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="303" y="439" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="428" width="150" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="483" y="439" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="428" width="190" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="633" y="439" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="428" width="125" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="823" y="439" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="458" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="43" y="469" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="458" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="173" y="469" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="458" width="180" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="303" y="469" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="458" width="150" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="483" y="469" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="458" width="190" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="633" y="469" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="458" width="125" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="823" y="469" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="488" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="43" y="499" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="488" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="173" y="499" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="488" width="180" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="303" y="499" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="488" width="150" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="483" y="499" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="488" width="190" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="633" y="499" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="488" width="125" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="823" y="499" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="518" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="43" y="529" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="518" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="173" y="529" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="518" width="180" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="303" y="529" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="518" width="150" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="483" y="529" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="518" width="190" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="633" y="529" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="518" width="125" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="823" y="529" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="548" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="43" y="559" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="548" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="173" y="559" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="548" width="180" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="303" y="559" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="548" width="150" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="483" y="559" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="548" width="190" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="633" y="559" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="548" width="125" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="823" y="559" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="578" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="43" y="589" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="578" width="130" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="173" y="589" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="578" width="180" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="303" y="589" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="578" width="150" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="483" y="589" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="578" width="190" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="633" y="589" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="578" width="125" height="30" rx="0" fill="#f3f3f3" stroke="#bbbbbb"/>
+<rect x="823" y="589" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="35" y="608" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="43" y="619" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="165" y="608" width="130" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="173" y="619" width="71.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="295" y="608" width="180" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="303" y="619" width="99.00000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="475" y="608" width="150" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="483" y="619" width="82.5" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="625" y="608" width="190" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="633" y="619" width="104.50000000000001" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="815" y="608" width="125" height="30" rx="0" fill="#ffffff" stroke="#bbbbbb"/>
+<rect x="823" y="619" width="68.75" height="8" rx="0" fill="#d0d0d0" stroke="#d0d0d0"/>
+<rect x="940" y="340" width="20" height="298" rx="0" fill="#eeeeee" stroke="#555555"/>
+<rect x="942" y="370" width="16" height="80" rx="6" fill="#bbbbbb" stroke="#888888"/>
+<text x="35" y="665.85" font-size="11" text-anchor="start" fill="#666666" font-weight="normal">Barre d'état : « 14 équipement(s) dans le parc — tri par type. »</text>
+<circle cx="20" cy="102" r="12" fill="#c0392b"/>
+<text x="20" y="107" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<circle cx="20" cy="262" r="12" fill="#c0392b"/>
+<text x="20" y="267" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<circle cx="487" cy="310" r="12" fill="#c0392b"/>
+<text x="487" y="315" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<circle cx="20" cy="352" r="12" fill="#c0392b"/>
+<text x="20" y="357" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
+<circle cx="974" cy="472" r="12" fill="#c0392b"/>
+<text x="974" y="477" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">5</text>
+<text x="1010" y="66.9" font-size="14" text-anchor="start" fill="#1f3a5f" font-weight="bold">Boîtes de dialogue</text>
+<rect x="1010" y="85" width="360" height="110" rx="0" fill="#fafafa" stroke="#333333"/>
+<rect x="1010" y="85" width="360" height="26" rx="0" fill="#d9d9d9" stroke="#333333"/>
+<text x="1018" y="102.2" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">  Erreur</text>
+<text x="1025" y="138.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">⛔  Numéro de série déjà existant.</text>
+<rect x="1265" y="157" width="80" height="28" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="1305.0" y="175.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">OK</text>
+<rect x="1010" y="215" width="360" height="110" rx="0" fill="#fafafa" stroke="#333333"/>
+<rect x="1010" y="215" width="360" height="26" rx="0" fill="#d9d9d9" stroke="#333333"/>
+<text x="1018" y="232.2" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">  Erreur</text>
+<text x="1025" y="268.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">⛔  Champ(s) obligatoire(s) manquant(s)</text>
+<rect x="1265" y="287" width="80" height="28" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="1305.0" y="305.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">OK</text>
+<rect x="1010" y="345" width="360" height="110" rx="0" fill="#fafafa" stroke="#333333"/>
+<rect x="1010" y="345" width="360" height="26" rx="0" fill="#d9d9d9" stroke="#333333"/>
+<text x="1018" y="362.2" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">  Suppression</text>
+<text x="1025" y="398.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">❓  Confirmer la suppression ?</text>
+<rect x="1175" y="417" width="80" height="28" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="1215.0" y="435.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Oui</text>
+<rect x="1265" y="417" width="80" height="28" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="1305.0" y="435.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">Non</text>
+<rect x="1010" y="475" width="360" height="110" rx="0" fill="#fafafa" stroke="#333333"/>
+<rect x="1010" y="475" width="360" height="26" rx="0" fill="#d9d9d9" stroke="#333333"/>
+<text x="1018" y="492.2" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">  OK</text>
+<text x="1025" y="528.2" font-size="12" text-anchor="start" fill="#222222" font-weight="normal">ℹ  Équipement ajouté.</text>
+<rect x="1265" y="547" width="80" height="28" rx="6" fill="#e6e6e6" stroke="#555555"/>
+<text x="1305.0" y="565.2" font-size="12" text-anchor="middle" fill="#222222" font-weight="normal">OK</text>
+<text x="1010" y="627.5" font-size="10" text-anchor="start" fill="#222222" font-weight="normal">① Formulaire : 2 Combobox (Type, État) remplies au démarrage + 4 Entry</text>
+<text x="1010" y="645.5" font-size="10" text-anchor="start" fill="#222222" font-weight="normal">② Boutons d'action placés horizontalement (Quitter isolé à droite)</text>
+<text x="1010" y="663.5" font-size="10" text-anchor="start" fill="#222222" font-weight="normal">③ Recherche rapide (filtre générique) et choix du tri</text>
+<text x="1010" y="681.5" font-size="10" text-anchor="start" fill="#222222" font-weight="normal">④ Tableau (Treeview) : 6 colonnes, sélection d'une ligne → formulaire</text>
+<text x="1010" y="699.5" font-size="10" text-anchor="start" fill="#222222" font-weight="normal">⑤ Barre de défilement verticale</text>
+</svg>
